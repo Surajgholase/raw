@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "title": "Welcome to JustChat News!",
+      "description": "This is a demo news article loaded from a static JSON file.",
+      "urlToImage": "https://via.placeholder.com/300x200.png?text=Demo+News",
+      "url": "https://example.com/article1"
+    },
+    {
+      "title": "Hidden Chat Feature",
+      "description": "Tap the hidden button in the app to start chatting with friends.",
+      "urlToImage": "https://via.placeholder.com/300x200.png?text=Chat+Feature",
+      "url": "https://example.com/article2"
+    },
+    {
+      "title": "Static News Working",
+      "description": "Your app is now showing news without any API key or external dependency.",
+      "urlToImage": "https://via.placeholder.com/300x200.png?text=Static+JSON",
+      "url": "https://example.com/article3"
+    }
+  ]
+}
